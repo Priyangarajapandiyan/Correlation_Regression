@@ -1,6 +1,4 @@
 # Correlation and regression for data analysis
-# NAME : PRIYANGA R
-# REG NO : 212223230161
 # Aim : 
 
 To analyse given data using coeffificient of correlation and regression line
@@ -22,10 +20,6 @@ If y represents the dependent variable and x the independent variable, this rela
 ![image](https://user-images.githubusercontent.com/104613195/168225866-ac8f6610-bdc3-4ac2-a24e-2b24ba08e189.png)
 
 # Program :
-```
-name : R Priyanga
-REF NO: 212223230161
-```
 ```python 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -87,8 +81,7 @@ Enter the values of Y separated by space
 10
 The Regression Y on X is Y = -0.664 ( X - 32.000) + 38.000
 ```
-![OutputGraph](https://github.com/user-attachments/assets/5c4fc23c-5d70-4d90-803a-1c9ebf5df161)
-
+![alt text](OutputGraph.png)
 
 
 # Result
